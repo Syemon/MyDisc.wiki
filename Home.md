@@ -9,3 +9,6 @@ To install MyDisc you have to have docker-compose installed. [Here](https://docs
 1. Pull project from the repository: `git pull https://github.com/Syemon/MyDisc.git`
 2. Enter created project: `cd MyDisc`
 3. Run docker containers: `docker-compose up`. **It may fail at the first time**.
+
+## Credits
+Front-end was created by [Martyna Szeszko](https://github.com/martyna007)
