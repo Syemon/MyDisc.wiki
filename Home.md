@@ -1,7 +1,7 @@
 # MyDisc 
 
 ## Description
-MyDisc is an aplication, who allows to create folders and store files in them. Back-end is written in Spring Boot, and front end in ReactJs it also included desktop application written in Electron.
+MyDisc is an desktop and web aplication, who allows to create folders and store files in them. Back-end is written in Spring Boot, and front end is written in ReactJs.
 
 ## Installation
 To install MyDisc you have to have docker-compose installed. [Here](https://docs.docker.com/compose/install/) is a documentation how to do it.
