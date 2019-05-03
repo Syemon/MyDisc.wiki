@@ -1,4 +1,5 @@
 ## API
+All the endpoints are documented on [swagger](https://app.swaggerhub.com/apis-docs/Syemon4/MyDisc/1.0.0)
 ### Actions
 **Folder:**
 * Create (in root folder/specific folder)
@@ -14,7 +15,5 @@
 * Delete
 * View details
 * List folder files
-
-All the endpoints are documented on [swagger](https://app.swaggerhub.com/apis-docs/Syemon4/MyDisc/1.0.0)
 
 ## Client (in development)
